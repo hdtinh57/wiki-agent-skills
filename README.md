@@ -36,6 +36,19 @@ After placing your files in `raw/`, tell your agent something like:
 /wiki Please use this repository root as the wiki workspace. Check `raw/` for source documents, bootstrap the wiki here if it does not exist yet, then ingest the documents without writing files outside this wiki root.
 ```
 
+## Ask from the existing wiki
+
+Once the wiki already has content, you can use `/wiki` for question-answering and maintenance too.
+
+Examples:
+
+```text
+/wiki What does this wiki currently say about federated learning?
+/wiki Answer from the existing wiki first, and only use raw sources if the wiki still has gaps.
+/wiki Compare the papers already ingested into this wiki.
+/wiki Lint this wiki and tell me what should be merged, renamed, or cleaned up.
+```
+
 ## What `/wiki` Does
 
 `/wiki` is an all-in-one wiki workflow.
